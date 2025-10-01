@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC-78 Dashboard Mock - Option A (Minimal Polish)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f6f6f7;
+            padding: 24px;
+            color: #202223;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #202223;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        /* Option A: Minimal Polish - Clean spacing, basic shadows, professional colors */
+        .card {
+            background: white;
+            border: 1px solid #e1e3e5;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Plan Info Card */
+        .plan-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .plan-title-section {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .plan-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #202223;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .badge-free {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .plan-limits {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: 13px;
+            color: #6d7175;
+        }
+
+        .upgrade-btn {
+            background: #008060;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .upgrade-btn:hover {
+            background: #006e52;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .stat-card {
+            padding: 16px;
+        }
+
+        .stat-title {
+            font-size: 13px;
+            color: #6d7175;
+            margin-bottom: 8px;
+        }
+
+        .stat-value {
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .stat-caution { color: #b98900; }
+        .stat-critical { color: #d72c0d; }
+
+        /* Design Note Banner */
+        .design-note {
+            background: #e0e3ff;
+            border: 1px solid #b4b9ff;
+            border-radius: 6px;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+
+        .design-note h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .design-note ul {
+            margin-left: 20px;
+            font-size: 13px;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Protection Dashboard</h1>
+
+        <div class="design-note">
+            <h3>🎨 Design Option A: Minimal Polish (Quick - 1-2 days)</h3>
+            <ul>
+                <li>Clean spacing & padding consistency (16px/20px standard)</li>
+                <li>Basic card shadows (subtle depth)</li>
+                <li>Professional color palette (not default blue)</li>
+                <li>Border-radius consistency (8px cards, 4px buttons)</li>
+                <li>Focus: Clean, professional, fast to implement</li>
+            </ul>
+        </div>
+
+        <!-- Plan Info Section -->
+        <div class="section">
+            <div class="card plan-card">
+                <div class="plan-title-section">
+                    <h2 class="plan-title">Your plan</h2>
+                    <span class="badge badge-free">Free</span>
+                </div>
+
+                <div class="plan-limits">
+                    <span>IP Block: 10</span>
+                    <span>•</span>
+                    <span>IP Allow: 10</span>
+                    <span>•</span>
+                    <span>Visitor Logs: 100</span>
+                    <span>•</span>
+                    <span>Custom Message: Pro only</span>
+                    <span>•</span>
+                    <span>VPN: Pro only</span>
+                </div>
+
+                <button class="upgrade-btn">Upgrade</button>
+            </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="section">
+            <div class="stats-grid">
+                <div class="card stat-card">
+                    <div class="stat-title">Restricted Countries</div>
+                    <div class="stat-value stat-caution">4</div>
+                </div>
+
+                <div class="card stat-card">
+                    <div class="stat-title">Blocked IPs</div>
+                    <div class="stat-value stat-critical">1</div>
+                </div>
+
+                <div class="card stat-card">
+                    <div class="stat-title">Threats Blocked</div>
+                    <div class="stat-value stat-critical">12</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chart Placeholder -->
+        <div class="section">
+            <div class="card">
+                <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 16px;">Analytics Charts & Map</h3>
+                <div style="padding: 60px; text-align: center; background: #f9fafb; border-radius: 6px; color: #6d7175;">
+                    [Interactive World Map + Charts would appear here]<br>
+                    <span style="font-size: 12px;">Using existing DashboardAnalytics component</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
